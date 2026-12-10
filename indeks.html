@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kopi Kita Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Kopi Kita Cafe</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">Keranjang</a>
+    </nav>
+
+    <section id="home">
+        <h2>Selamat Datang di Kopi Kita</h2>
+        <p>Nikmati kopi dan makanan favoritmu di sini.</p>
+    </section>
+
+    <section id="about">
+        <h2>Tentang Kami</h2>
+        <p>Kopi Kita Cafe adalah tempat untuk menikmati kopi dan makanan dengan suasana yang nyaman.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Menu Kami</h2>
+
+        <button onclick="tampilMenu('Semua')">Semua</button>
+        <button onclick="tampilMenu('Kopi')">Kopi</button>
+        <button onclick="tampilMenu('Makanan')">Makanan</button>
+        <button onclick="tampilMenu('Dessert')">Dessert</button>
+
+        <div id="daftarMenu"></div>
+    </section>
+
+    <section id="cart">
+        <h2>Keranjang Belanja</h2>
+        <div id="isiKeranjang"></div>
+        <h3 id="total">Total: Rp0</h3>
+
+        <button onclick="bukaCheckout()">Checkout</button>
+    </section>
+
+    <section id="checkout" style="display:none;">
+        <h2>Checkout</h2>
+
+        <form id="formCheckout">
+            <label>Nama Pembeli</label>
+            <input type="text" id="nama" required>
+
+            <label>Metode Pembayaran</label>
+            <select id="pembayaran">
+                <option>Cash</option>
+                <option>QRIS</option>
+                <option>Transfer Bank</option>
+            </select>
+
+            <button type="submit">Buat Pesanan</button>
+        </form>
+    </section>
+
+    <section id="struk" style="display:none;">
+        <h2>Struk Pesanan</h2>
+        <div id="isiStruk"></div>
+    </section>
+
+    <section id="chat">
+        <h2>Chatbot Kopi Kita</h2>
+
+        <div id="pesanChat"></div>
+
+        <input type="text" id="pertanyaan" placeholder="Tulis pertanyaan...">
+
+        <button onclick="kirimPesan()">Kirim</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

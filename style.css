@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1 {
+    background-color: #5c3825;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 0;
+}
+
+nav {
+    background-color: #8b5e3c;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 25px;
+    margin: 15px;
+}
+
+button {
+    background-color: #8b5e3c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #5c3825;
+}
+
+.menu {
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    width: 200px;
+}
+
+input, select {
+    display: block;
+    padding: 10px;
+    margin: 10px 0;
+    width: 90%;
+    max-width: 350px;
+}
+
+#chat {
+    background-color: #f0e2d3;
+    border-radius: 10px;
+}
+
+#pesanChat {
+    background-color: white;
+    padding: 10px;
+    min-height: 50px;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .menu {
+        width: 80%;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
